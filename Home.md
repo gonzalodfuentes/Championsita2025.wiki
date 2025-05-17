@@ -13,7 +13,7 @@ El objetivo del trabajo es desarrollar un videojuego en red de fútbol en 2D par
 ## Alcance 
 El alcance involucra la creación del juego con las tecnologías mencionadas, la versión de práctica, la versión multijugador (en red), la creación de todas las modalidades. También el desarrollo de todas las “físicas” del juego y todo las mecánicas propuestas. 
 
-#### _ALCANCE MÍNIMO_: 
+### _ALCANCE MÍNIMO_: 
 * Conseguir implementar las modalidades de Fútbol, Futsal, Especial (con sus personajes).
 * Conseguir implementar todos los avatares posibles.
 * Conseguir implementar el modo local y online, ambos de 2 jugadores.
