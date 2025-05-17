@@ -1,15 +1,15 @@
 ## Contenidos 
 
-- [Controles del Juego](#controles-del-juego)
-- [Mecánicas del Juego](#mecánicas-del-juego)
-  - [Modalidad Futsal](#modalidad-futsal)
-  - [Modalidad Futbol](#modalidad-futbol)
-  - [Modalidad Real Futsal](#modalidad-real-futsal)
-  - [Modalidad Real Futbol](#modalidad-real-futbol)
-  - [Modalidad Especial](#modalidad-especial)
-- [Personajes Especiales](#personajes-especiales)
-- [Funcionalidad de la Estamina](#funcionalidad-de-la-estamina)
-- [Partidos](#partidos)
+[Controles del Juego](#controles-del-juego)
+[Mecánicas del Juego](#mecánicas-del-juego)
+[Modalidad Futsal](#modalidad-futsal)
+[Modalidad Futbol](#modalidad-futbol)
+[Modalidad Real Futsal](#modalidad-real-futsal)
+[Modalidad Real Futbol](#modalidad-real-futbol)
+[Modalidad Especial](#modalidad-especial)
+[Personajes Especiales](#personajes-especiales)
+[Funcionalidad de la Estamina](#funcionalidad-de-la-estamina)
+[Partidos](#partidos)
 
 
 # Controles del Juego
