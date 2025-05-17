@@ -1,6 +1,11 @@
 # Championsita 2025 
 Bienvenido a la wiki de nuestro videojuego!
 
+[Objetivo](https://github.com/gonzalodfuentes/Championsita2025/wiki#objetivo)
+
+[Alcance](https://github.com/gonzalodfuentes/Championsita2025/wiki#alcance)
+
+[Game Design ](https://github.com/gonzalodfuentes/Championsita2025/wiki#game-design-apartado-de-dise%C3%B1o-del-juego)
 
 ## Objetivo
 El objetivo del trabajo es desarrollar un videojuego en red de fútbol en 2D para PC, siendo el mismo programado en Java con la integración y uso de LibGDX.
