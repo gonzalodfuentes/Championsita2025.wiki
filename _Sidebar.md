@@ -1,1 +1,5 @@
-https://github.com/gonzalodfuentes/Championsita2025
+### 🏠 Navegación
+
+- [Inicio](Home)
+- [📖 Guía del Juego](Guía-del-Juego)
+- [🛠️ Actualizaciones](Actualizaciones)
