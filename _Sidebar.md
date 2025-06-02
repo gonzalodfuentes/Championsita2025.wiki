@@ -1,3 +1,3 @@
 - [🏠 Principal](Home)
 - [📖 Guía del Juego](guía)
-- [🛠️ Guía de Instalacion](Guía de Instalacion)
+- [🛠️ Guía de Instalacion](https://github.com/gonzalodfuentes/Championsita2025.wiki.git)
