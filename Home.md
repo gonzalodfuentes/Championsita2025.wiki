@@ -67,7 +67,7 @@ Juego basado en el estilo de **HaxBall** con varias mecánicas agregadas y mayor
 - Opciones
 - Inventario
 
-📸 **[Agregar aquí una captura del menú principal del juego]**
+![image](https://github.com/user-attachments/assets/7d0e6930-e66a-4dc3-bb58-8a806a9ff7f3)
 
 ### 🕹️ Jugabilidad
 
@@ -78,7 +78,7 @@ Juego basado en el estilo de **HaxBall** con varias mecánicas agregadas y mayor
   - Modo Especial con personajes únicos
   - Diferente estética, sonidos, música y animaciones
 
-📸 **[Agregar imagen alusiva al gameplay general]**
+![image](https://github.com/user-attachments/assets/85e22665-4bfe-4207-85c7-326e1bca4eed)
 
 ---
 
@@ -140,7 +140,7 @@ Cada modalidad tiene su propia cancha, física y reglas:
   - 🟠 Naranja: recargando (interrumpible)
   - 🔴 Roja: recargando (no usable)
 
-📸 **[Agregar imagen del selector de personaje o habilidades]**
+![image](https://github.com/user-attachments/assets/3b35437b-cf4c-4217-b4fc-6a7ac5095cd4)
 
 ---
 
@@ -178,7 +178,7 @@ Cada modalidad tiene su propia cancha, física y reglas:
 - Elige mapa, tiempo y modo
 - Inicia y finaliza el partido
 
-📸 **[Agregar imagen del lobby o selección de avatares]**
+![image](https://github.com/user-attachments/assets/ede29c82-af2b-4dbf-a8da-41eeb2269a06)
 
 ---
 
@@ -211,18 +211,16 @@ Cada modalidad tiene su propia cancha, física y reglas:
   - Lobby de conexión
   - Control de eventos de partido
 
-📸 **[Agregar diagrama de arquitectura si se desea]**
-
 ---
 
 ## 8. Cronograma de trabajo
 
 | Fase                   | Estado           |
 |------------------------|------------------|
-| Diseño y propuesta     | ✅ Listo         |
-| Implementación básica  | 🟡 En progreso   |
-| Lógica de red          | ⏳ Próximamente  |
-| Pulido y testeo        | 🔲 Pendiente     |
+| Diseño y propuesta     | 🟡 En progreso  |
+| Implementación básica  | 🔲 Pendiente    |
+| Lógica de red          | 🔲 Pendiente    |
+| Pulido y testeo        | 🔲 Pendiente    |
 
 ---
 
