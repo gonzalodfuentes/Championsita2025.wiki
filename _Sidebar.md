@@ -1,3 +1,3 @@
 - [🏠 Principal](Home)
 - [📖 Guía del Juego](guía)
-- [🛠️ Actualizaciones](Actualizaciones)
+- [🛠️ Guía de Instalacion](Guía de Instalacion)
